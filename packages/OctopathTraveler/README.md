@@ -6,7 +6,7 @@ Requires runtime 25 (Eden Duo 1.4.0 or later). The display canvas and touch targ
 
 **This companion changes your game.** Battle commands by touch are on from the start. Using items and changing gear by touch are off until you switch them on. All of them run the game's own code, so what they do is written to your save the next time the game saves. The companion also adds a small helper to the running game when it starts. Keep a backup of your save.
 
-**Version 1.0.0** includes Journey, Party, Tales, Map, a treasure finder, an automatic battle screen, and healing with items and changing gear by touch. The pages open once you start or load a game.
+**Version 1.0.0a** includes Journey, Party, Tales, Map, a treasure finder, an automatic battle screen, and healing with items and changing gear by touch. The pages open once you start or load a game.
 
 **Journey** shows your location, money and play time, and has two views.
 
@@ -114,8 +114,7 @@ Most of these were run on a computer against the game's own files, with made-up 
 
     cmake --build <dir> --target dsmod-octopath-traveler && ctest --test-dir <dir> -R dsmod-octopath-traveler
 
-[`tools/octopath-traveler/`](../../tools/octopath-traveler/README.md) has the page generator, the helper's builder and its test, a plain Android build and a
-host test script without cmake. The tests use made-up archives and game memory; no game files are needed.
+[`tools/octopath-traveler/`](../../tools/octopath-traveler/) has the helper's builder (`build_helper_patch.py`) and the plain Android build (`build_android.sh`). No game files are needed to build; the module reads its resources from the user's own game at runtime.
 
 ## Licence and credits
 

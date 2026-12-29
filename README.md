@@ -16,6 +16,8 @@
 - 中文界面文字、简体中文字形回退和中文游戏文本表自动探测。
 - 4:3 / 1280×960 布局适配及中英文文本宽度处理。
 - 保留原模块的地图、队伍、装备、技能、物品、章节、触控操作和 helper 逻辑。
+- 内嵌 Droid Sans Fallback 中文字体子集，子集化与字形分析方法见 `references/font-subsetting.md`。
+- 原生模块仅含 android-arm64-v8a（RP Duo 平台）；打包工具仍支持按需附加 linux-x86_64。
 
 ## 目录
 
@@ -23,6 +25,7 @@
 - `native/helper/ot1_guest_helper.S`：游戏内 helper 汇编源文件。
 - `packages/OctopathTraveler/`：模块清单、补丁数据和包说明。
 - `tools/`：Android 编译和 package 构建脚本。
+- `references/`：字体子集化等构建参考资料。
 
 ## 构建
 
@@ -30,7 +33,7 @@ Android 构建需要 Android NDK r28b、Python 3，以及 Eden Duo 源码 checko
 
 ```bash
 ANDROID_NDK=/path/to/android-ndk-r28b \
-  bash tools/octopath-traveler/build_android.sh /path/to/eden-duo /path/to/output 1.0.0
+  bash tools/octopath-traveler/build_android.sh /path/to/eden-duo /path/to/output 1.0.0a
 ```
 
 上游运行时仓库和该 companion 源码分别维护；不要把游戏 ROM、PAK、存档或提取出的游戏资源提交到 GitHub。模块在运行时从用户自己的游戏读取资源。
