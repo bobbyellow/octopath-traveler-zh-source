@@ -842,8 +842,8 @@ void Painter::GearView(Canvas& c, const GameState& s, const Member& m, const Par
     for (const Attribute& a : kAttributes) {
         Icon(c, Art(data_.Icon(a.icon)), ax + 16, y, 34, 34, true);
         const std::string value = Grouped(data_.Maximum(m, a.stat));
-        Write(c, float(ax + aw - 18), float(y + 1), value, 26, kCream, Align::Right);
-        Fit(c, float(ax + 60), float(y + 4), data_.Text(a.label), 22, kDim, float(aw - 84) - Width(value, 26));
+        Write(c, float(ax + aw - 18), float(y + 1), value, 20, kCream, Align::Right);
+        Fit(c, float(ax + 60), float(y + 4), data_.Text(a.label), 22, kDim, float(aw - 84) - Width(value, 20));
         y += 43;
     }
     Write(c, ax + aw / 2, float(y), "Weapons not counted", 18, kDim, Align::Center);
@@ -852,10 +852,10 @@ void Painter::GearView(Canvas& c, const GameState& s, const Member& m, const Par
     const int left = data_.ToNextLevel(m, part);
     const bool more = data_.grow.count(m.level + 1) != 0;
     Write(c, ax + 20, float(y + 42), more ? "Next level" : "Highest level", 20, kDim);
-    if (more) Write(c, float(ax + aw - 18), float(y + 39), Grouped(left) + " EXP", 23, kCream, Align::Right);
+    if (more) Write(c, float(ax + aw - 18), float(y + 39), Grouped(left) + " EXP", 21, kCream, Align::Right);
     Bar(c, ax + 20, y + 72, aw - 38, part, kHpBar);
     Write(c, ax + 20, float(y + 90), "Job points", 20, kDim);
-    Write(c, float(ax + aw - 18), float(y + 87), Grouped(m.jp) + " JP", 23, kCream, Align::Right);
+    Write(c, float(ax + aw - 18), float(y + 87), Grouped(m.jp) + " JP", 21, kCream, Align::Right);
 
     if (slots.empty()) return;
     const int slot = slots[size_t(picked)];
@@ -1453,7 +1453,7 @@ std::string Painter::UnitName(const BattleUnit& unit) const {
 void Painter::TurnOrder(Canvas& c, const BattleState& battle, bool next) {
     const auto& order = next ? battle.next_order : battle.order;
     const int x = next ? 640 : 24;
-    const auto label = next ? "Next turn" : battle.turn > 0 ? "Turn " + std::to_string(battle.turn) : "This turn";
+    const auto label = next ? "下一个回合" : battle.turn > 0 ? "回合 " + std::to_string(battle.turn) : "本回合";
     Write(c, x, 381, label, 23, kGold);
     if (order.empty()) return;
     const int count = std::min(10, int(order.size()));
@@ -1493,7 +1493,7 @@ void Painter::EnemyCard(Canvas& c, const BattleUnit& u, int x, int width, bool a
     int font = wide ? 32 : 27;
     while (font > 19 && Width(name, font) > room) --font;
     Write(c, start, 79 + (27 - font) / 2, name, font, active ? kBright : kCream, Align::Left, room);
-    if (u.level > 0) Write(c, right, 85, "Lv " + std::to_string(u.level), 19, kDim, Align::Right, 62);
+    if (u.level > 0) Write(c, right, 85, "Lv " + std::to_string(u.level), 17, kDim, Align::Right, 62);
     Icon(c, Art("Battle/Texture/UiTX_Battle_EnmBreake_Icon_001"), left, 121, 64, 64);
     Write(c, left + 32, 134, std::to_string(u.shield), 28, kCream, Align::Center);
     Write(c, left + 67, 126, u.broken ? "Broken" : "Shield", 22, u.broken ? kTeal : kCream, Align::Left, right - left - 67);

@@ -33,7 +33,7 @@ Android 构建需要 Android NDK r28b、Python 3，以及 Eden Duo 源码 checko
 
 ```bash
 ANDROID_NDK=/path/to/android-ndk-r28b \
-  bash tools/octopath-traveler/build_android.sh /path/to/eden-duo /path/to/output 1.0.0a
+  bash tools/octopath-traveler/build_android.sh /path/to/eden-duo /path/to/output 1.0.0-b
 ```
 
 上游运行时仓库和该 companion 源码分别维护；不要把游戏 ROM、PAK、存档或提取出的游戏资源提交到 GitHub。模块在运行时从用户自己的游戏读取资源。

@@ -28,7 +28,7 @@ from pathlib import Path, PurePosixPath
 
 TITLE_ID_RE = re.compile(r"^[0-9A-Fa-f]{16}$")
 BUILD_ID_RE = re.compile(r"^(?:[0-9A-F]{16}|[0-9A-F]{64})$")
-VERSION_RE = re.compile(r"^\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+|[A-Za-z][0-9A-Za-z.-]*)?$")
+VERSION_RE = re.compile(r"^\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$")
 PLATFORMS = {"android-arm64-v8a", "linux-x86_64"}
 
 # Investigation artefacts must stay out of a portable package.  Referenced map, icon, HUD, and
@@ -510,7 +510,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--output", type=Path, default=Path("."), help="archive output directory")
     parser.add_argument("--title-id", help="16-digit title ID (required when source lacks one)")
     parser.add_argument("--name", help="display name; defaults to dualscreen manifest name")
-    parser.add_argument("--version", default="1.0.0a", help="package version (default: 1.0.0a)")
+    parser.add_argument("--version", default="1.0.0-b", help="package version (default: 1.0.0-b)")
     parser.add_argument(
         "--module",
         action="append",
