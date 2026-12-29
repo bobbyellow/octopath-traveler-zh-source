@@ -41,3 +41,7 @@ ANDROID_NDK=/path/to/android-ndk-r28b \
 ## 许可证
 
 本项目源代码按 `LICENSE` 中的 GPL-3.0-or-later 发布。内置 Droid Sans Fallback 字体子集的 Apache-2.0 许可见 `native/modules/OT1_ZH_FONT_LICENSE.txt`；打包字体的许可副本位于 package 的 `dualscreen/LICENSES/`。
+
+效果图
+<img width="1920" height="2040" alt="Screenshot_20261230-001" src="https://github.com/user-attachments/assets/66f2714b-ced2-43aa-95c0-0ab107ab3ac4" />
+<img width="1920" height="2040" alt="Screenshot_20261230-002" src="https://github.com/user-attachments/assets/0bbe8890-6d1d-483c-abbe-1f13b7b47462" />
