@@ -5,6 +5,8 @@
 ## 上游与署名
 
 - 上游项目：[igawa6/eden-duo-companions](https://github.com/igawa6/eden-duo-companions)
+- 原版插件 https://github.com/igawa6/eden-duo-companions/releases/tag/octopath-traveler-1.0.0
+- 对应版本OCTOPATH TRAVELER (010057D006492000), update 1.0.5 (v327680), English.
 - 上游 OCTOPATH TRAVELER companion 贡献者：**GeigeeTech**（按上游 README 的 contributor 标注）
 - Eden Duo 运行时/SDK：[igawa6/eden-duo](https://github.com/igawa6/eden-duo)
 - 本包保留上游 GPL-3.0-or-later 源码许可证及第三方字体许可证。发布衍生版本时请继续保留上述署名和许可证文件，并明确标注自己新增的修改。
