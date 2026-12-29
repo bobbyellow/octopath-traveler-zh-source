@@ -1,0 +1,5417 @@
+{
+ "format": 1,
+ "title_id": "010057D006492000",
+ "name": "八方旅人",
+ "min_runtime": 25,
+ "requires_module": true,
+ "canvas_w": 1280,
+ "canvas_h": 960,
+ "background": "#FF000000",
+ "nav": false,
+ "flags": {
+  "ot1.textured": 0,
+  "ot1.contents": 0,
+  "ot1.touch": 0,
+  "ot1.gear_touch": 0,
+  "ot1.reveal": 0,
+  "ot1.meet": 0
+ },
+ "persist_flags": [
+  "ot1.textured",
+  "ot1.contents",
+  "ot1.touch",
+  "ot1.gear_touch",
+  "ot1.reveal",
+  "ot1.meet"
+ ],
+ "actions": {
+  "tab0": {
+   "kind": "module",
+   "action": "tab",
+   "argument": 0
+  },
+  "tab1": {
+   "kind": "module",
+   "action": "tab",
+   "argument": 1
+  },
+  "tab2": {
+   "kind": "module",
+   "action": "tab",
+   "argument": 2
+  },
+  "tab3": {
+   "kind": "module",
+   "action": "tab",
+   "argument": 3
+  },
+  "card0": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 0
+  },
+  "tavern0": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 4
+  },
+  "card1": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 1
+  },
+  "tavern1": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 5
+  },
+  "card2": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 2
+  },
+  "tavern2": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 6
+  },
+  "card3": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 3
+  },
+  "tavern3": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 7
+  },
+  "journey0": {
+   "kind": "module",
+   "action": "journey",
+   "argument": 0
+  },
+  "journey1": {
+   "kind": "module",
+   "action": "journey",
+   "argument": 1
+  },
+  "area_row0": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 0
+  },
+  "area_row1": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 1
+  },
+  "area_row2": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 2
+  },
+  "area_row3": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 3
+  },
+  "area_row4": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 4
+  },
+  "area_row5": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 5
+  },
+  "area_row6": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 6
+  },
+  "area_row7": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 7
+  },
+  "area_row8": {
+   "kind": "module",
+   "action": "area_row",
+   "argument": 8
+  },
+  "area_previous": {
+   "kind": "module",
+   "action": "area_page",
+   "argument": -1
+  },
+  "area_next": {
+   "kind": "module",
+   "action": "area_page",
+   "argument": 1
+  },
+  "contents": {
+   "kind": "flag",
+   "flag": "ot1.contents"
+  },
+  "find0": {
+   "kind": "module",
+   "action": "find",
+   "argument": 0
+  },
+  "find1": {
+   "kind": "module",
+   "action": "find",
+   "argument": 1
+  },
+  "find2": {
+   "kind": "module",
+   "action": "find",
+   "argument": 2
+  },
+  "find3": {
+   "kind": "module",
+   "action": "find",
+   "argument": 3
+  },
+  "find4": {
+   "kind": "module",
+   "action": "find",
+   "argument": 4
+  },
+  "find5": {
+   "kind": "module",
+   "action": "find",
+   "argument": 5
+  },
+  "find6": {
+   "kind": "module",
+   "action": "find",
+   "argument": 6
+  },
+  "find7": {
+   "kind": "module",
+   "action": "find",
+   "argument": 7
+  },
+  "find8": {
+   "kind": "module",
+   "action": "find",
+   "argument": 8
+  },
+  "find9": {
+   "kind": "module",
+   "action": "find",
+   "argument": 9
+  },
+  "find10": {
+   "kind": "module",
+   "action": "find",
+   "argument": 10
+  },
+  "find11": {
+   "kind": "module",
+   "action": "find",
+   "argument": 11
+  },
+  "find12": {
+   "kind": "module",
+   "action": "find",
+   "argument": 12
+  },
+  "find13": {
+   "kind": "module",
+   "action": "find",
+   "argument": 13
+  },
+  "find_close": {
+   "kind": "module",
+   "action": "find_close",
+   "argument": 0
+  },
+  "background0": {
+   "kind": "flag",
+   "flag": "ot1.textured",
+   "value": 0
+  },
+  "background1": {
+   "kind": "flag",
+   "flag": "ot1.textured",
+   "value": 1
+  },
+  "traveler0": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 0
+  },
+  "traveler1": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 1
+  },
+  "traveler2": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 2
+  },
+  "traveler3": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 3
+  },
+  "traveler4": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 4
+  },
+  "traveler5": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 5
+  },
+  "traveler6": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 6
+  },
+  "traveler7": {
+   "kind": "module",
+   "action": "traveler",
+   "argument": 7
+  },
+  "view0": {
+   "kind": "module",
+   "action": "view",
+   "argument": 0
+  },
+  "view1": {
+   "kind": "module",
+   "action": "view",
+   "argument": 1
+  },
+  "view2": {
+   "kind": "module",
+   "action": "view",
+   "argument": 2
+  },
+  "gear0": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 0
+  },
+  "gear1": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 1
+  },
+  "gear2": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 2
+  },
+  "gear3": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 3
+  },
+  "gear4": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 4
+  },
+  "gear5": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 5
+  },
+  "gear6": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 6
+  },
+  "gear7": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 7
+  },
+  "gear8": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 8
+  },
+  "gear9": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 9
+  },
+  "gear10": {
+   "kind": "module",
+   "action": "gear",
+   "argument": 10
+  },
+  "gear_touch": {
+   "kind": "flag",
+   "flag": "ot1.gear_touch"
+  },
+  "piece0": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 0
+  },
+  "piece1": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 1
+  },
+  "piece2": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 2
+  },
+  "piece3": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 3
+  },
+  "piece4": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 4
+  },
+  "piece5": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 5
+  },
+  "piece6": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 6
+  },
+  "piece7": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 7
+  },
+  "piece8": {
+   "kind": "module",
+   "action": "piece",
+   "argument": 8
+  },
+  "piece_back": {
+   "kind": "module",
+   "action": "piece_back",
+   "argument": 0
+  },
+  "pieces_previous": {
+   "kind": "module",
+   "action": "piece_page",
+   "argument": -1
+  },
+  "pieces_next": {
+   "kind": "module",
+   "action": "piece_page",
+   "argument": 1
+  },
+  "wear": {
+   "kind": "module",
+   "action": "wear",
+   "argument": 0
+  },
+  "skill0": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 0
+  },
+  "item0": {
+   "kind": "module",
+   "action": "item",
+   "argument": 0
+  },
+  "skill1": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 1
+  },
+  "item1": {
+   "kind": "module",
+   "action": "item",
+   "argument": 1
+  },
+  "skill2": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 2
+  },
+  "item2": {
+   "kind": "module",
+   "action": "item",
+   "argument": 2
+  },
+  "skill3": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 3
+  },
+  "item3": {
+   "kind": "module",
+   "action": "item",
+   "argument": 3
+  },
+  "skill4": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 4
+  },
+  "item4": {
+   "kind": "module",
+   "action": "item",
+   "argument": 4
+  },
+  "skill5": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 5
+  },
+  "item5": {
+   "kind": "module",
+   "action": "item",
+   "argument": 5
+  },
+  "skill6": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 6
+  },
+  "item6": {
+   "kind": "module",
+   "action": "item",
+   "argument": 6
+  },
+  "skill7": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 7
+  },
+  "item7": {
+   "kind": "module",
+   "action": "item",
+   "argument": 7
+  },
+  "skill8": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 8
+  },
+  "item8": {
+   "kind": "module",
+   "action": "item",
+   "argument": 8
+  },
+  "skill9": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 9
+  },
+  "item9": {
+   "kind": "module",
+   "action": "item",
+   "argument": 9
+  },
+  "skill10": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 10
+  },
+  "item10": {
+   "kind": "module",
+   "action": "item",
+   "argument": 10
+  },
+  "skill11": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 11
+  },
+  "item11": {
+   "kind": "module",
+   "action": "item",
+   "argument": 11
+  },
+  "skill12": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 12
+  },
+  "item12": {
+   "kind": "module",
+   "action": "item",
+   "argument": 12
+  },
+  "skill13": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 13
+  },
+  "item13": {
+   "kind": "module",
+   "action": "item",
+   "argument": 13
+  },
+  "skill14": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 14
+  },
+  "item14": {
+   "kind": "module",
+   "action": "item",
+   "argument": 14
+  },
+  "skill15": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 15
+  },
+  "item15": {
+   "kind": "module",
+   "action": "item",
+   "argument": 15
+  },
+  "support0": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 16
+  },
+  "support1": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 17
+  },
+  "support2": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 18
+  },
+  "support3": {
+   "kind": "module",
+   "action": "skill",
+   "argument": 19
+  },
+  "pocket0": {
+   "kind": "module",
+   "action": "pocket",
+   "argument": 0
+  },
+  "pocket1": {
+   "kind": "module",
+   "action": "pocket",
+   "argument": 1
+  },
+  "pocket2": {
+   "kind": "module",
+   "action": "pocket",
+   "argument": 2
+  },
+  "pocket3": {
+   "kind": "module",
+   "action": "pocket",
+   "argument": 3
+  },
+  "pocket4": {
+   "kind": "module",
+   "action": "pocket",
+   "argument": 4
+  },
+  "items_previous": {
+   "kind": "module",
+   "action": "items",
+   "argument": -1
+  },
+  "items_next": {
+   "kind": "module",
+   "action": "items",
+   "argument": 1
+  },
+  "touch": {
+   "kind": "flag",
+   "flag": "ot1.touch"
+  },
+  "use0": {
+   "kind": "module",
+   "action": "use",
+   "argument": 0
+  },
+  "use1": {
+   "kind": "module",
+   "action": "use",
+   "argument": 1
+  },
+  "use2": {
+   "kind": "module",
+   "action": "use",
+   "argument": 2
+  },
+  "use3": {
+   "kind": "module",
+   "action": "use",
+   "argument": 3
+  },
+  "tales_view0": {
+   "kind": "module",
+   "action": "tales_view",
+   "argument": 0
+  },
+  "tales_view1": {
+   "kind": "module",
+   "action": "tales_view",
+   "argument": 1
+  },
+  "tale0": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 0
+  },
+  "tale1": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 1
+  },
+  "tale2": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 2
+  },
+  "tale3": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 3
+  },
+  "tale4": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 4
+  },
+  "tale5": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 5
+  },
+  "tale6": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 6
+  },
+  "tale7": {
+   "kind": "module",
+   "action": "tale",
+   "argument": 7
+  },
+  "chapter0": {
+   "kind": "module",
+   "action": "chapter",
+   "argument": 0
+  },
+  "chapter1": {
+   "kind": "module",
+   "action": "chapter",
+   "argument": 1
+  },
+  "chapter2": {
+   "kind": "module",
+   "action": "chapter",
+   "argument": 2
+  },
+  "chapter3": {
+   "kind": "module",
+   "action": "chapter",
+   "argument": 3
+  },
+  "step0": {
+   "kind": "module",
+   "action": "step",
+   "argument": 0
+  },
+  "step1": {
+   "kind": "module",
+   "action": "step",
+   "argument": 1
+  },
+  "step2": {
+   "kind": "module",
+   "action": "step",
+   "argument": 2
+  },
+  "step3": {
+   "kind": "module",
+   "action": "step",
+   "argument": 3
+  },
+  "step4": {
+   "kind": "module",
+   "action": "step",
+   "argument": 4
+  },
+  "step5": {
+   "kind": "module",
+   "action": "step",
+   "argument": 5
+  },
+  "step6": {
+   "kind": "module",
+   "action": "step",
+   "argument": 6
+  },
+  "step7": {
+   "kind": "module",
+   "action": "step",
+   "argument": 7
+  },
+  "step8": {
+   "kind": "module",
+   "action": "step",
+   "argument": 8
+  },
+  "step9": {
+   "kind": "module",
+   "action": "step",
+   "argument": 9
+  },
+  "step10": {
+   "kind": "module",
+   "action": "step",
+   "argument": 10
+  },
+  "step11": {
+   "kind": "module",
+   "action": "step",
+   "argument": 11
+  },
+  "step12": {
+   "kind": "module",
+   "action": "step",
+   "argument": 12
+  },
+  "step13": {
+   "kind": "module",
+   "action": "step",
+   "argument": 13
+  },
+  "step14": {
+   "kind": "module",
+   "action": "step",
+   "argument": 14
+  },
+  "step15": {
+   "kind": "module",
+   "action": "step",
+   "argument": 15
+  },
+  "step16": {
+   "kind": "module",
+   "action": "step",
+   "argument": 16
+  },
+  "step17": {
+   "kind": "module",
+   "action": "step",
+   "argument": 17
+  },
+  "steps_previous": {
+   "kind": "module",
+   "action": "step_page",
+   "argument": -1
+  },
+  "steps_next": {
+   "kind": "module",
+   "action": "step_page",
+   "argument": 1
+  },
+  "side0": {
+   "kind": "module",
+   "action": "side",
+   "argument": 0
+  },
+  "side1": {
+   "kind": "module",
+   "action": "side",
+   "argument": 1
+  },
+  "side2": {
+   "kind": "module",
+   "action": "side",
+   "argument": 2
+  },
+  "side3": {
+   "kind": "module",
+   "action": "side",
+   "argument": 3
+  },
+  "side4": {
+   "kind": "module",
+   "action": "side",
+   "argument": 4
+  },
+  "side5": {
+   "kind": "module",
+   "action": "side",
+   "argument": 5
+  },
+  "side6": {
+   "kind": "module",
+   "action": "side",
+   "argument": 6
+  },
+  "side7": {
+   "kind": "module",
+   "action": "side",
+   "argument": 7
+  },
+  "side8": {
+   "kind": "module",
+   "action": "side",
+   "argument": 8
+  },
+  "side9": {
+   "kind": "module",
+   "action": "side",
+   "argument": 9
+  },
+  "side10": {
+   "kind": "module",
+   "action": "side",
+   "argument": 10
+  },
+  "sides_previous": {
+   "kind": "module",
+   "action": "side_page",
+   "argument": -1
+  },
+  "sides_next": {
+   "kind": "module",
+   "action": "side_page",
+   "argument": 1
+  },
+  "place": {
+   "kind": "module",
+   "action": "place",
+   "argument": "$payload"
+  },
+  "place_close": {
+   "kind": "module",
+   "action": "place_close",
+   "argument": 0
+  },
+  "map_here": {
+   "kind": "view_reset",
+   "view": "ot1_map"
+  },
+  "map_whole": {
+   "kind": "view_zoom_step",
+   "view": "ot1_map",
+   "factor": 0.01
+  },
+  "previous": {
+   "kind": "module",
+   "action": "enemies",
+   "argument": -1
+  },
+  "next": {
+   "kind": "module",
+   "action": "enemies",
+   "argument": 1
+  },
+  "meet": {
+   "kind": "flag",
+   "flag": "ot1.meet"
+  },
+  "reveal": {
+   "kind": "flag",
+   "flag": "ot1.reveal"
+  },
+  "choice0": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 0
+  },
+  "choice1": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 1
+  },
+  "choice2": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 2
+  },
+  "choice3": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 3
+  },
+  "choice4": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 4
+  },
+  "choice5": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 5
+  },
+  "choice6": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 6
+  },
+  "choice7": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 7
+  },
+  "choice8": {
+   "kind": "module",
+   "action": "choose",
+   "argument": 8
+  },
+  "boost_less": {
+   "kind": "module",
+   "action": "boost",
+   "argument": -1
+  },
+  "boost_more": {
+   "kind": "module",
+   "action": "boost",
+   "argument": 1
+  },
+  "weapon0": {
+   "kind": "module",
+   "action": "weapon",
+   "argument": 0
+  },
+  "weapon1": {
+   "kind": "module",
+   "action": "weapon",
+   "argument": 1
+  },
+  "weapon2": {
+   "kind": "module",
+   "action": "weapon",
+   "argument": 2
+  },
+  "weapon3": {
+   "kind": "module",
+   "action": "weapon",
+   "argument": 3
+  },
+  "weapon4": {
+   "kind": "module",
+   "action": "weapon",
+   "argument": 4
+  },
+  "weapon5": {
+   "kind": "module",
+   "action": "weapon",
+   "argument": 5
+  },
+  "menu_previous": {
+   "kind": "module",
+   "action": "menu_page",
+   "argument": -1
+  },
+  "menu_next": {
+   "kind": "module",
+   "action": "menu_page",
+   "argument": 1
+  },
+  "back": {
+   "kind": "module",
+   "action": "back",
+   "argument": 0
+  },
+  "foe0": {
+   "kind": "module",
+   "action": "foe",
+   "argument": 0
+  },
+  "ally0": {
+   "kind": "module",
+   "action": "ally",
+   "argument": 0
+  },
+  "foe1": {
+   "kind": "module",
+   "action": "foe",
+   "argument": 1
+  },
+  "ally1": {
+   "kind": "module",
+   "action": "ally",
+   "argument": 1
+  },
+  "foe2": {
+   "kind": "module",
+   "action": "foe",
+   "argument": 2
+  },
+  "ally2": {
+   "kind": "module",
+   "action": "ally",
+   "argument": 2
+  },
+  "foe3": {
+   "kind": "module",
+   "action": "foe",
+   "argument": 3
+  },
+  "ally3": {
+   "kind": "module",
+   "action": "ally",
+   "argument": 3
+  },
+  "confirm": {
+   "kind": "module",
+   "action": "confirm",
+   "argument": 0
+  },
+  "answer_yes": {
+   "kind": "module",
+   "action": "answer",
+   "argument": 0
+  },
+  "answer_no": {
+   "kind": "module",
+   "action": "answer",
+   "argument": 1
+  }
+ },
+ "map": {
+  "style": {
+   "background": "#FF000000"
+  },
+  "areas": {
+   "land": {
+    "min": [
+     0,
+     0
+    ],
+    "max": [
+     2424,
+     1610
+    ],
+    "clamp_view": true,
+    "image": "module:ot1:land",
+    "dynamic_markers": [
+     {
+      "group": "place",
+      "count": 160,
+      "x": "ot1.pin{i}.x",
+      "y": "ot1.pin{i}.y",
+      "icon_src_bind": "ot1.pin{i}.src",
+      "size_world": 130,
+      "size_max": 128
+     },
+     {
+      "group": "name",
+      "count": 32,
+      "x": "ot1.town{i}.x",
+      "y": "ot1.town{i}.y",
+      "icon_src_bind": "ot1.town{i}.src",
+      "size_world": 260,
+      "size_max": 256
+     }
+    ]
+   }
+  }
+ },
+ "pages": [
+  {
+   "id": "main",
+   "widgets": [
+    {
+     "type": "image",
+     "rect": [
+      0,
+      0,
+      1280,
+      960
+     ],
+     "src_bind": "ot1.page",
+     "src_hold": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      0,
+      868,
+      320,
+      92
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.field",
+     "on_tap": "tab0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      320,
+      868,
+      320,
+      92
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.field",
+     "on_tap": "tab1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      640,
+      868,
+      320,
+      92
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.field",
+     "on_tap": "tab2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      960,
+      868,
+      320,
+      92
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.field",
+     "on_tap": "tab3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      153,
+      607,
+      219
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "card0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      663,
+      298,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "tavern0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      648,
+      153,
+      607,
+      219
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "card1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      335,
+      663,
+      298,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "tavern1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      384,
+      607,
+      219
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "card2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      646,
+      663,
+      298,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "tavern2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      648,
+      384,
+      607,
+      219
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "card3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      957,
+      663,
+      298,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "tavern3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      96,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey_tab",
+     "on_tap": "journey0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      260,
+      96,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey_tab",
+     "on_tap": "journey1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      321,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      372,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      424,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      476,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      527,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      579,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      630,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      682,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      733,
+      491,
+      52
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "area_row8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      791,
+      145,
+      62
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area_pages",
+     "on_tap": "area_previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      384,
+      791,
+      145,
+      62
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area_pages",
+     "on_tap": "area_next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      791,
+      677,
+      62
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.area",
+     "on_tap": "contents",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way0.y",
+     "src_bind": "ot1.way0.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall0"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way0.y",
+     "src_bind": "ot1.way0.src",
+     "src_hold": true,
+     "need_bind": "ot1.low0"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      377,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall0",
+     "on_tap": "find0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      377,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low0",
+     "on_tap": "find0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way1.y",
+     "src_bind": "ot1.way1.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall1"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way1.y",
+     "src_bind": "ot1.way1.src",
+     "src_hold": true,
+     "need_bind": "ot1.low1"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      420,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall1",
+     "on_tap": "find1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      406,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low1",
+     "on_tap": "find1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way2.y",
+     "src_bind": "ot1.way2.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall2"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way2.y",
+     "src_bind": "ot1.way2.src",
+     "src_hold": true,
+     "need_bind": "ot1.low2"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      462,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall2",
+     "on_tap": "find2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      436,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low2",
+     "on_tap": "find2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way3.y",
+     "src_bind": "ot1.way3.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall3"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way3.y",
+     "src_bind": "ot1.way3.src",
+     "src_hold": true,
+     "need_bind": "ot1.low3"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      505,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall3",
+     "on_tap": "find3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      465,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low3",
+     "on_tap": "find3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way4.y",
+     "src_bind": "ot1.way4.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall4"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way4.y",
+     "src_bind": "ot1.way4.src",
+     "src_hold": true,
+     "need_bind": "ot1.low4"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      548,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall4",
+     "on_tap": "find4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      494,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low4",
+     "on_tap": "find4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way5.y",
+     "src_bind": "ot1.way5.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall5"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way5.y",
+     "src_bind": "ot1.way5.src",
+     "src_hold": true,
+     "need_bind": "ot1.low5"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      590,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall5",
+     "on_tap": "find5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      524,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low5",
+     "on_tap": "find5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way6.y",
+     "src_bind": "ot1.way6.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall6"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way6.y",
+     "src_bind": "ot1.way6.src",
+     "src_hold": true,
+     "need_bind": "ot1.low6"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      633,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall6",
+     "on_tap": "find6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      553,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low6",
+     "on_tap": "find6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way7.y",
+     "src_bind": "ot1.way7.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall7"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way7.y",
+     "src_bind": "ot1.way7.src",
+     "src_hold": true,
+     "need_bind": "ot1.low7"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      676,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall7",
+     "on_tap": "find7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      582,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low7",
+     "on_tap": "find7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way8.y",
+     "src_bind": "ot1.way8.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall8"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way8.y",
+     "src_bind": "ot1.way8.src",
+     "src_hold": true,
+     "need_bind": "ot1.low8"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      718,
+      677,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tall8",
+     "on_tap": "find8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      612,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low8",
+     "on_tap": "find8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way9.y",
+     "src_bind": "ot1.way9.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall9"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way9.y",
+     "src_bind": "ot1.way9.src",
+     "src_hold": true,
+     "need_bind": "ot1.low9"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      641,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low9",
+     "on_tap": "find9",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way10.y",
+     "src_bind": "ot1.way10.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall10"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way10.y",
+     "src_bind": "ot1.way10.src",
+     "src_hold": true,
+     "need_bind": "ot1.low10"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      670,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low10",
+     "on_tap": "find10",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way11.y",
+     "src_bind": "ot1.way11.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall11"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way11.y",
+     "src_bind": "ot1.way11.src",
+     "src_hold": true,
+     "need_bind": "ot1.low11"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      700,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low11",
+     "on_tap": "find11",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way12.y",
+     "src_bind": "ot1.way12.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall12"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way12.y",
+     "src_bind": "ot1.way12.src",
+     "src_hold": true,
+     "need_bind": "ot1.low12"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      729,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low12",
+     "on_tap": "find12",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way13.y",
+     "src_bind": "ot1.way13.src",
+     "src_hold": true,
+     "need_bind": "ot1.tall13"
+    },
+    {
+     "type": "image",
+     "rect": [
+      985,
+      377,
+      258,
+      39
+     ],
+     "y_bind": "ot1.way13.y",
+     "src_bind": "ot1.way13.src",
+     "src_hold": true,
+     "need_bind": "ot1.low13"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      566,
+      758,
+      677,
+      29
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.low13",
+     "on_tap": "find13",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark0.x",
+     "y_bind": "ot1.mark0.y",
+     "src_bind": "ot1.mark0.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark1.x",
+     "y_bind": "ot1.mark1.y",
+     "src_bind": "ot1.mark1.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark2.x",
+     "y_bind": "ot1.mark2.y",
+     "src_bind": "ot1.mark2.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark3.x",
+     "y_bind": "ot1.mark3.y",
+     "src_bind": "ot1.mark3.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark4.x",
+     "y_bind": "ot1.mark4.y",
+     "src_bind": "ot1.mark4.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark5.x",
+     "y_bind": "ot1.mark5.y",
+     "src_bind": "ot1.mark5.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark6.x",
+     "y_bind": "ot1.mark6.y",
+     "src_bind": "ot1.mark6.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark7.x",
+     "y_bind": "ot1.mark7.y",
+     "src_bind": "ot1.mark7.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark8.x",
+     "y_bind": "ot1.mark8.y",
+     "src_bind": "ot1.mark8.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark9.x",
+     "y_bind": "ot1.mark9.y",
+     "src_bind": "ot1.mark9.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark10.x",
+     "y_bind": "ot1.mark10.y",
+     "src_bind": "ot1.mark10.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark11.x",
+     "y_bind": "ot1.mark11.y",
+     "src_bind": "ot1.mark11.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark12.x",
+     "y_bind": "ot1.mark12.y",
+     "src_bind": "ot1.mark12.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      747,
+      572,
+      66,
+      57
+     ],
+     "x_bind": "ot1.mark13.x",
+     "y_bind": "ot1.mark13.y",
+     "src_bind": "ot1.mark13.src",
+     "need_bind": "ot1.finding"
+    },
+    {
+     "type": "image",
+     "rect": [
+      1012,
+      427,
+      233,
+      210
+     ],
+     "src_bind": "ot1.far",
+     "src_hold": true,
+     "need_bind": "ot1.far_key"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1018,
+      716,
+      225,
+      66
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.finding",
+     "on_tap": "find_close",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      818,
+      788,
+      215,
+      60
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "background0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1049,
+      788,
+      215,
+      60
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.journey",
+     "on_tap": "background1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      107,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      201,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      295,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      389,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      484,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      578,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      672,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      766,
+      388,
+      94
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "traveler7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      101,
+      273,
+      60
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "view0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      710,
+      101,
+      273,
+      60
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "view1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      991,
+      101,
+      273,
+      60
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.party",
+     "on_tap": "view2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      212,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      281,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      350,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      420,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      489,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      558,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      628,
+      491,
+      69
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_tall",
+     "on_tap": "gear6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      212,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      257,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      302,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      348,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      393,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      438,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      484,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      529,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      574,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      620,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear9",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      665,
+      491,
+      45
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_short",
+     "on_tap": "gear10",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1003,
+      727,
+      248,
+      50
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.gear_key",
+     "on_tap": "gear_touch",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      222,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      270,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      318,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      366,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      414,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      462,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      510,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      558,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      606,
+      417,
+      48
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      735,
+      171,
+      132,
+      50
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.pieces",
+     "on_tap": "piece_back",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      438,
+      658,
+      142,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.piece_pages",
+     "on_tap": "pieces_previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      721,
+      658,
+      142,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.piece_pages",
+     "on_tap": "pieces_next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      898,
+      610,
+      349,
+      66
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.wear",
+     "on_tap": "wear",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      213,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      231,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      257,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      278,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      300,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      325,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      344,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      372,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      388,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      420,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      431,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      467,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      475,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      514,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      518,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      561,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      213,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      231,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      257,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill9",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      278,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item9",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      300,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill10",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      325,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item10",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      344,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill11",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      372,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item11",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      388,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill12",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      420,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item12",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      431,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill13",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      467,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item13",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      475,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill14",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      514,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item14",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      852,
+      518,
+      412,
+      44
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "skill15",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      561,
+      403,
+      47
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "item15",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      620,
+      403,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "support0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      620,
+      403,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "support1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      663,
+      403,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "support2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      663,
+      403,
+      43
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.skills",
+     "on_tap": "support3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      165,
+      161,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "pocket0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      598,
+      165,
+      161,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "pocket1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      766,
+      165,
+      161,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "pocket2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      934,
+      165,
+      161,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "pocket3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1102,
+      165,
+      161,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.items",
+     "on_tap": "pocket4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      617,
+      227,
+      57
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.item_pages",
+     "on_tap": "items_previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1036,
+      617,
+      227,
+      57
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.item_pages",
+     "on_tap": "items_next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1045,
+      624,
+      206,
+      50
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.use_key0",
+     "on_tap": "touch",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1045,
+      679,
+      206,
+      50
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.use_key1",
+     "on_tap": "touch",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      777,
+      202,
+      78
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.use0",
+     "on_tap": "use0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      644,
+      777,
+      202,
+      78
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.use1",
+     "on_tap": "use1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      846,
+      777,
+      202,
+      78
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.use2",
+     "on_tap": "use2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1049,
+      777,
+      202,
+      78
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.use3",
+     "on_tap": "use3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      96,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales_tab",
+     "on_tap": "tales_view0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      260,
+      96,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales_tab",
+     "on_tap": "tales_view1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      152,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      240,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      328,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      416,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      504,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      592,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      680,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      768,
+      388,
+      88
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "tale7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      226,
+      202,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "chapter0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      640,
+      226,
+      202,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "chapter1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      851,
+      226,
+      202,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "chapter2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1061,
+      226,
+      202,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "chapter3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      290,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      326,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      363,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      399,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      436,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      472,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      508,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      545,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      581,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      290,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step9",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      326,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step10",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      363,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step11",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      399,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step12",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      436,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step13",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      472,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step14",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      508,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step15",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      545,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step16",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      849,
+      581,
+      403,
+      36
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tales",
+     "on_tap": "step17",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      429,
+      628,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tale_pages",
+     "on_tap": "steps_previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1036,
+      628,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.tale_pages",
+     "on_tap": "steps_next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      195,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      248,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      301,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      355,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      408,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      461,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      515,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      568,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      621,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      675,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side9",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      728,
+      553,
+      53
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.sides",
+     "on_tap": "side10",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      37,
+      791,
+      155,
+      62
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.side_pages",
+     "on_tap": "sides_previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      436,
+      791,
+      155,
+      62
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.side_pages",
+     "on_tap": "sides_next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "map",
+     "id": "ot1_map",
+     "rect": [
+      25,
+      155,
+      1230,
+      704
+     ],
+     "area": "land",
+     "area_label": false,
+     "bg": "#FF000000",
+     "need_bind": "ot1.map",
+     "pan_zoom": true,
+     "min_zoom": 1,
+     "max_zoom": 3,
+     "on_marker_tap": "place",
+     "marker_tap_groups": [
+      "place"
+     ],
+     "marker_hit_px": 48,
+     "on_map_tap": "place_close",
+     "empty_tap_deselects": false,
+     "view_rect_x0_bind": "ot1.near.x0",
+     "view_rect_y0_bind": "ot1.near.y0",
+     "view_rect_x1_bind": "ot1.near.x1",
+     "view_rect_y1_bind": "ot1.near.y1"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      25,
+      96,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.map",
+     "on_tap": "map_here",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      260,
+      96,
+      227,
+      55
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.map",
+     "on_tap": "map_whole",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      33,
+      162,
+      462,
+      690
+     ],
+     "src_bind": "ot1.card",
+     "need_bind": "ot1.card_left"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      162,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left0",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      248,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left1",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      334,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left2",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      420,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left3",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      507,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left4",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      593,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left5",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      679,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left6",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      765,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left7",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      419,
+      162,
+      76,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_left",
+     "on_tap": "place_close",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "image",
+     "rect": [
+      785,
+      162,
+      462,
+      690
+     ],
+     "src_bind": "ot1.card",
+     "need_bind": "ot1.card_right"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      162,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right0",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      248,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right1",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      334,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right2",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      420,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right3",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      507,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right4",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      593,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right5",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      679,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right6",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      785,
+      765,
+      462,
+      86
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right7",
+     "input_block": true
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1171,
+      162,
+      76,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.card_right",
+     "on_tap": "place_close",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      370,
+      0,
+      161,
+      57
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.paging",
+     "on_tap": "previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      661,
+      0,
+      145,
+      57
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.paging",
+     "on_tap": "next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      630,
+      475,
+      421,
+      64
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.meet_key",
+     "on_tap": "meet",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      925,
+      0,
+      339,
+      57
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.battle_controls",
+     "on_tap": "reveal",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      455,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      455,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      851,
+      455,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      530,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      530,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      851,
+      530,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      604,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice6",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      604,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice7",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      851,
+      604,
+      396,
+      68
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.many",
+     "on_tap": "choice8",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      455,
+      396,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.few",
+     "on_tap": "choice0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      455,
+      396,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.few",
+     "on_tap": "choice1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      851,
+      455,
+      396,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.few",
+     "on_tap": "choice2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      33,
+      567,
+      396,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.few",
+     "on_tap": "choice3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      442,
+      567,
+      396,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.few",
+     "on_tap": "choice4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      851,
+      567,
+      396,
+      105
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.few",
+     "on_tap": "choice5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      126,
+      677,
+      116,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.commands",
+     "on_tap": "boost_less",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      396,
+      677,
+      116,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.commands",
+     "on_tap": "boost_more",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      685,
+      677,
+      87,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.weapons",
+     "on_tap": "weapon0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      780,
+      677,
+      87,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.weapons",
+     "on_tap": "weapon1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      875,
+      677,
+      87,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.weapons",
+     "on_tap": "weapon2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      970,
+      677,
+      87,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.weapons",
+     "on_tap": "weapon3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1065,
+      677,
+      87,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.weapons",
+     "on_tap": "weapon4",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1160,
+      677,
+      87,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.weapons",
+     "on_tap": "weapon5",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      776,
+      677,
+      173,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.menu_pages",
+     "on_tap": "menu_previous",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1074,
+      677,
+      173,
+      71
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.menu_pages",
+     "on_tap": "menu_next",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      1049,
+      389,
+      211,
+      64
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.back",
+     "on_tap": "back",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      59,
+      1247,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes1",
+     "on_tap": "foe0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      763,
+      1247,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies1",
+     "on_tap": "ally0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      59,
+      617,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes2",
+     "on_tap": "foe0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      763,
+      617,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies2",
+     "on_tap": "ally0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      646,
+      59,
+      617,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes2",
+     "on_tap": "foe1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      646,
+      763,
+      617,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies2",
+     "on_tap": "ally1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      59,
+      407,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes3",
+     "on_tap": "foe0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      763,
+      407,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies3",
+     "on_tap": "ally0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      436,
+      59,
+      407,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes3",
+     "on_tap": "foe1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      436,
+      763,
+      407,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies3",
+     "on_tap": "ally1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      855,
+      59,
+      407,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes3",
+     "on_tap": "foe2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      855,
+      763,
+      407,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies3",
+     "on_tap": "ally2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      59,
+      302,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes4",
+     "on_tap": "foe0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      17,
+      763,
+      302,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies4",
+     "on_tap": "ally0",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      331,
+      59,
+      302,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes4",
+     "on_tap": "foe1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      331,
+      763,
+      302,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies4",
+     "on_tap": "ally1",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      646,
+      59,
+      302,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes4",
+     "on_tap": "foe2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      646,
+      763,
+      302,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies4",
+     "on_tap": "ally2",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      961,
+      59,
+      302,
+      254
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.foes4",
+     "on_tap": "foe3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      961,
+      763,
+      302,
+      185
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.allies4",
+     "on_tap": "ally3",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      826,
+      654,
+      421,
+      91
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.aiming",
+     "on_tap": "confirm",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      239,
+      583,
+      388,
+      92
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.asking",
+     "on_tap": "answer_yes",
+     "input_block": true,
+     "haptic": "light"
+    },
+    {
+     "type": "rect",
+     "rect": [
+      652,
+      583,
+      388,
+      92
+     ],
+     "color": "#00000000",
+     "need_bind": "ot1.asking",
+     "on_tap": "answer_no",
+     "input_block": true,
+     "haptic": "light"
+    }
+   ]
+  }
+ ]
+}
